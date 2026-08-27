@@ -1,6 +1,5 @@
 suhu = float(input('masukan suhu yang ingin di input:'))
 
-
 fahrenheit = (suhu * 9/5) + 32
 print(f"{suhu}°C sama dengan {fahrenheit:.2f}°F")
 
@@ -18,7 +17,7 @@ for i in data:
         genap += 1
     else:
         ganjil += 1
-
+ 
 print('== HASIL ANALISiS ==')
 print(f"""
 {first} adalah angka {'GENAP' if first % 2 == 0 else 'GANJIL' }
@@ -344,7 +343,7 @@ for i in range(1,6):
     print(i ,end= '')
     print('.',end=' ' )
     for j in range(6):
-        print('[X]', '[ ]', end=' ')
+        print('[X]', '[ ]',end=' ')
     print()
 
 
@@ -467,7 +466,7 @@ def menu():
         print(is_validasi, error)
         return
     else:
-        print(is_validasi, error)
+        print(is_validasi, True)
     
     print('== ANALISI INVESTASI ==')
     akhir , bunga = bunga_majemuk(principal,rate,time)
