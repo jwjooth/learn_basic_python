@@ -1,5 +1,4 @@
-suhu = float(input('masukan suhu yang ingin di input:'))
-
+suhu = float(input("masukan suhu yang ingin di konfersi :".title()))
 fahrenheit = (suhu * 9/5) + 32
 print(f"{suhu}°C sama dengan {fahrenheit:.2f}°F")
 
